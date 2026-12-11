@@ -22,9 +22,15 @@ Welcome to my GitHub! I'm passionate about data analytics, machine learning and 
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ummasalmaj2004-netizen&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=86400)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ummasalmaj2004-netizen&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400)
+## 📊 GitHub Activity
+
+You can explore my repositories, projects and coding contributions through my GitHub profile.
+
+[![GitHub Repositories](https://img.shields.io/badge/Explore-My_Repositories-38BDF8?style=for-the-badge&logo=github)](https://github.com/ummasalmaj2004-netizen?tab=repositories)
+
+[![GitHub Contributions](https://img.shields.io/badge/View-Contributions-238636?style=for-the-badge&logo=github)](https://github.com/ummasalmaj2004-netizen?tab=overview)
+
 
 ---
 
