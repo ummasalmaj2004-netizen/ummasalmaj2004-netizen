@@ -28,15 +28,6 @@ Welcome to my GitHub! I'm passionate about data analytics, machine learning and 
 
 ---
 
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [Python & Machine Learning](https://github.com/ummasalmaj2004-netizen/python-machine-learning-projects) | Machine learning and Python projects |
-| [Data Analysis](https://github.com/ummasalmaj2004-netizen/Data-Analysis-projects) | Data exploration and analytics |
-| [S² Bites](https://github.com/ummasalmaj2004-netizen/s2-_Bites-) | Nigerian food ordering web application |
-| [Mobile Applications](https://github.com/ummasalmaj2004-netizen/Mobile-Application) | Android and Kotlin development |
-| [Google Cloud Portfolio](https://github.com/ummasalmaj2004-netizen/google-cloud-foundations-portfolio) | Google Cloud learning and labs |
 
 ---
 
